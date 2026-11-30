@@ -21,7 +21,7 @@ Website: **[getflick.net](https://getflick.net)**
 curl -fsSL https://getflick.net/install.sh | bash
 ```
 
-or download it from the [latest release](https://github.com/jmwoliver/flick/releases/latest). **Flick for iPhone** is on its way to the App Store; until then, [build it from source](#build-from-source).
+or download it from the [latest release](https://github.com/jmwoliver/flick/releases/latest). **Flick for iPhone** is free on the [App Store](https://apps.apple.com/app/flick-remote-for-mac/id6840168204).
 
 ## Gestures
 

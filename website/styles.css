@@ -255,3 +255,7 @@ section h2 { font-size: clamp(26px, 3.4vw, 34px); letter-spacing: -0.02em; margi
   .prose { padding: 40px 16px 56px; }
   .demo-steps { font-size: 13px; gap: 4px; }
 }
+
+/* App Store link in the install steps */
+.store-link { display: flex; width: fit-content; align-items: center; margin-top: 10px; padding: 10px 16px; border-radius: 10px; background: var(--code-bg); color: var(--code-text); font-weight: 600; font-size: 15px; text-decoration: none; }
+.store-link:hover { background: #44403c; }
